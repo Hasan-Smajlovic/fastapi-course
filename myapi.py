@@ -22,6 +22,8 @@ class UpdateStudent(BaseModel):
     age: Optional[int] = None
     class_name: Optional[str] = None
 
+    
+
 @app.get("/")
 def index():
     return {'name': 'First Data'}
